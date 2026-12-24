@@ -1,0 +1,50 @@
+{"id": "q00", "model": "thinker", "output": "Answer: 0", "finish_reason": "stop", "correct": false}
+{"id": "q01", "model": "thinker", "output": "Answer: 1", "finish_reason": "stop", "correct": false}
+{"id": "q02", "model": "thinker", "output": "Answer: 2", "finish_reason": "stop", "correct": false}
+{"id": "q03", "model": "thinker", "output": "Answer: 3", "finish_reason": "stop", "correct": false}
+{"id": "q04", "model": "thinker", "output": "Answer: 4", "finish_reason": "stop", "correct": false}
+{"id": "q05", "model": "thinker", "output": "Answer: 5", "finish_reason": "stop", "correct": true}
+{"id": "q06", "model": "thinker", "output": "Answer: 6", "finish_reason": "stop", "correct": true}
+{"id": "q07", "model": "thinker", "output": "Answer: 7", "finish_reason": "stop", "correct": true}
+{"id": "q08", "model": "thinker", "output": "Answer: 8", "finish_reason": "stop", "correct": true}
+{"id": "q09", "model": "thinker", "output": "Answer: 9", "finish_reason": "stop", "correct": true}
+{"id": "q10", "model": "thinker", "output": "Answer: 10", "finish_reason": "stop", "correct": true}
+{"id": "q11", "model": "thinker", "output": "Answer: 11", "finish_reason": "stop", "correct": true}
+{"id": "q12", "model": "thinker", "output": "Answer: 12", "finish_reason": "stop", "correct": true}
+{"id": "q13", "model": "thinker", "output": "Answer: 13", "finish_reason": "stop", "correct": true}
+{"id": "q14", "model": "thinker", "output": "Answer: 14", "finish_reason": "stop", "correct": true}
+{"id": "q15", "model": "thinker", "output": "Answer: 15", "finish_reason": "stop", "correct": true}
+{"id": "q16", "model": "thinker", "output": "Answer: 16", "finish_reason": "stop", "correct": true}
+{"id": "q17", "model": "thinker", "output": "Answer: 17", "finish_reason": "stop", "correct": true}
+{"id": "q18", "model": "thinker", "output": "Answer: 18", "finish_reason": "stop", "correct": true}
+{"id": "q19", "model": "thinker", "output": "Answer: 19", "finish_reason": "stop", "correct": true}
+{"id": "q20", "model": "thinker", "output": "Answer: 20", "finish_reason": "stop", "correct": true}
+{"id": "q21", "model": "thinker", "output": "Answer: 21", "finish_reason": "stop", "correct": true}
+{"id": "q22", "model": "thinker", "output": "Answer: 22", "finish_reason": "stop", "correct": true}
+{"id": "q23", "model": "thinker", "output": "Answer: 23", "finish_reason": "stop", "correct": true}
+{"id": "q24", "model": "thinker", "output": "Answer: 24", "finish_reason": "stop", "correct": true}
+{"id": "q25", "model": "thinker", "output": "Answer: 25", "finish_reason": "stop", "correct": true}
+{"id": "q26", "model": "thinker", "output": "Answer: 26", "finish_reason": "stop", "correct": true}
+{"id": "q27", "model": "thinker", "output": "Answer: 27", "finish_reason": "stop", "correct": true}
+{"id": "q28", "model": "thinker", "output": "Answer: 28", "finish_reason": "stop", "correct": true}
+{"id": "q29", "model": "thinker", "output": "Answer: 29", "finish_reason": "stop", "correct": true}
+{"id": "q30", "model": "thinker", "output": "Answer: 30", "finish_reason": "stop", "correct": true}
+{"id": "q31", "model": "thinker", "output": "Answer: 31", "finish_reason": "stop", "correct": true}
+{"id": "q32", "model": "thinker", "output": "Answer: 32", "finish_reason": "stop", "correct": true}
+{"id": "q33", "model": "thinker", "output": "Answer: 33", "finish_reason": "stop", "correct": true}
+{"id": "q34", "model": "thinker", "output": "Answer: 34", "finish_reason": "stop", "correct": true}
+{"id": "q35", "model": "thinker", "output": "Answer: 35", "finish_reason": "stop", "correct": true}
+{"id": "q36", "model": "thinker", "output": "Answer: 36", "finish_reason": "stop", "correct": true}
+{"id": "q37", "model": "thinker", "output": "Answer: 37", "finish_reason": "stop", "correct": true}
+{"id": "q38", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q39", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q40", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q41", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q42", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q43", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q44", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q45", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q46", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q47", "model": "thinker", "output": "Let me check each case. First,", "finish_reason": "length", "correct": false}
+{"id": "q48", "model": "thinker", "output": "", "finish_reason": null, "correct": false, "error": "429 rate limited"}
+{"id": "q49", "model": "thinker", "output": "", "finish_reason": null, "correct": false, "error": "429 rate limited"}
